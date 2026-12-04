@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">नेपाली टाइपर</string>
+    <string name="ime_name">Nepali Typer keyboard</string>
+    <string name="subtype_label">Nepali (Roman)</string>
+</resources>
